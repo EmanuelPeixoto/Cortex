@@ -7,6 +7,7 @@ in
     ./database.nix
     ./facerecognition.nix
     ./facerecognition-share.nix
+    ./facerecognition-dupcheck.nix
     ./php.nix
   ];
 
