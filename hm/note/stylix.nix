@@ -19,6 +19,10 @@
       qt.enable = true;
       firefox.profileNames = [ "default" ];
       zen-browser.profileNames = [ "default" ];
+      # TEMPORARY: home-manager removed programs.wayprompt (nixpkgs dropped the
+      # unmaintained package), but Stylix still ships a wayprompt target that
+      # sets it. Drop this line once Stylix removes its wayprompt module.
+      wayprompt.enable = false;
     };
 
     base16Scheme = "${pkgs.base16-schemes}/share/themes/oxocarbon-dark.yaml";
