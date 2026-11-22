@@ -16,6 +16,7 @@ in
   services.nginx.virtualHosts = {
     "catchall-https" = {
       serverName = "_";
+      quic = true;
       listen = [
         {
           addr = "0.0.0.0";
